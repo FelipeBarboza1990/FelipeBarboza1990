@@ -42,6 +42,17 @@ texto (PBIP: TMDL e PBIR), gerado por Python e validado no CI; 180 testes de qua
 
 `Power BI` `DAX` `SQL` `PostgreSQL` `Python` `pandas` `PBIP`
 
+### [Smart Stock](https://github.com/FelipeBarboza1990/smart-stock)
+Gestão de estoque full stack com **reposição inteligente**: saldo derivado de um livro de movimentos com custo médio,
+bloqueio de estoque negativo com lock de linha no PostgreSQL (testado com 8 requisições simultâneas), pedidos de
+compra com recebimento parcial, curva ABC, alertas e previsão de demanda escolhida por backtest de 5 modelos
+(WAPE de 18,1% contra 21,4% do baseline). 74 testes, CI, Docker; front-end no GitHub Pages e API no Render.
+**[Demo online](https://felipebarboza1990.github.io/smart-stock/)** (usuário `operador` ou `admin`, senha `demo1234`).
+
+*Full-stack inventory system with a movement ledger, concurrency-safe stock, demand forecasting and auto-generated purchase orders.*
+
+`React` `TypeScript` `Vite` `FastAPI` `PostgreSQL` `SQLAlchemy` `Docker` `GitHub Actions`
+
 ### [NeuroThay](https://github.com/FelipeBarboza1990/neurothay)
 Plataforma SaaS para clínicas multidisciplinares acompanharem crianças neurodivergentes: plano
 terapêutico versionado, registro de sessões, evolução, agenda com checagem de conflito, portal dos pais,
