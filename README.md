@@ -8,14 +8,14 @@
 da modelagem do banco à API, ao painel e ao deploy, sempre com testes e documentação.
 Formado em Análise e Desenvolvimento de Sistemas (Estácio, 2026) · Nova Iguaçu, RJ.
 
-Antes da tecnologia, passei mais de 10 anos no controle operacional de obras e produção, e desde 2020
+Antes da tecnologia, trabalhei de 2011 a 2017 no controle operacional de obras e produção (apontador e balanceiro), e desde 2020
 administro a TS3 Smart, minha empresa de hospedagem de servidores de comunicação. Por isso começo
 sempre pelo problema do negócio: quem usa, o que decide e como medir se funcionou.
 
 **EN** · Python developer focused on **back-end, data and AI-powered solutions**. I build complete systems,
 from database modeling to API, dashboard and deployment, with automated tests and documentation.
 Technologist degree in Systems Analysis and Development (Estácio, 2026), based in Rio de Janeiro, Brazil.
-Over 10 years of operations background before tech, and I have run my own hosting business since 2020.
+I worked in construction operations control from 2011 to 2017, and I have run my own hosting business since 2020.
 
 ---
 
