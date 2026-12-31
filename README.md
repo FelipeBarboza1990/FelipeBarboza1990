@@ -96,9 +96,11 @@ Todos os projetos em Python têm testes automatizados rodando no GitHub Actions.
 ## 📊 GitHub
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=FelipeBarboza1990&show_icons=true&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub de Felipe Barboza">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeBarboza1990&layout=compact&hide_border=true&langs_count=8" alt="Linguagens mais usadas">
+  <img height="180" src="profile-summary-card-output/default/3-stats.svg" alt="Estatísticas do GitHub de Felipe Barboza">
+  <img height="180" src="profile-summary-card-output/default/1-repos-per-language.svg" alt="Linguagens por repositório">
 </p>
+
+<sub>Cartões gerados diariamente por GitHub Actions neste repositório.</sub>
 
 ## 📫 Contato · Contact
 
