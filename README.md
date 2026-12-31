@@ -2,6 +2,8 @@
 
 ### Software Developer · Data Analytics · AI Solutions
 
+🌐 **[felipebarboza1990.github.io](https://felipebarboza1990.github.io)** · [LinkedIn](https://www.linkedin.com/in/felipe-barboza) · [felipebarboza01@gmail.com](mailto:felipebarboza01@gmail.com)
+
 **PT** · Desenvolvedor Python com foco em **back-end, dados e soluções com IA**. Construo sistemas completos,
 da modelagem do banco à API, ao painel e ao deploy, sempre com testes e documentação.
 Formado em Análise e Desenvolvimento de Sistemas (Estácio, 2026) · Nova Iguaçu, RJ.
@@ -112,7 +114,7 @@ Todos os projetos em Python têm testes automatizados rodando no GitHub Actions.
 
 ## 📫 Contato · Contact
 
-[LinkedIn](https://www.linkedin.com/in/felipe-barboza) · [felipebarboza01@gmail.com](mailto:felipebarboza01@gmail.com)
+[Portfólio](https://felipebarboza1990.github.io) · [LinkedIn](https://www.linkedin.com/in/felipe-barboza) · [felipebarboza01@gmail.com](mailto:felipebarboza01@gmail.com)
 
 Aberto a vagas de **Desenvolvedor Python Júnior, Desenvolvedor de Software Júnior, Desenvolvedor de APIs,
 Analista de Sistemas Júnior, Analista de Dados Júnior e Analista de BI Júnior**, híbrido no Rio de Janeiro
