@@ -1,0 +1,24 @@
+name: Cartões de estatísticas do perfil
+
+# Gera os SVGs de estatísticas dentro deste repositório (sem depender de um servidor externo
+# disponível na hora em que alguém abre o perfil). Roda uma vez por dia.
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          TIME_ZONE: America/Sao_Paulo
+          THEME: default
