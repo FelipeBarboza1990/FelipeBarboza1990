@@ -1,49 +1,109 @@
-# Olá, eu sou o Felipe Barboza 👋
+# Felipe Barboza
 
-**Analista de Dados Júnior** · Python · SQL · Power BI · Pandas · Automação com APIs
-Formado em Análise e Desenvolvimento de Sistemas (Estácio, 2026) · Nova Iguaçu, RJ
+### Software Developer · Data Analytics · AI Solutions
 
-Transformo dados operacionais em informação para decisão. Antes de chegar aos dados, passei mais de 10 anos no controle operacional de obras e produção. Desde 2020 administro a TS3 Smart, minha empresa de hospedagem de servidores de comunicação. Por isso sempre começo pelo problema do negócio.
+🇧🇷 Desenvolvedor Python com foco em **back-end, dados e soluções com IA**. Construo sistemas completos,
+da modelagem do banco à API, ao painel e ao deploy, sempre com testes e documentação.
+Formado em Análise e Desenvolvimento de Sistemas (Estácio, 2026) · Nova Iguaçu, RJ.
 
-### 🛠️ Stack
+Antes da tecnologia, passei mais de 10 anos no controle operacional de obras e produção, e desde 2020
+administro a TS3 Smart, minha empresa de hospedagem de servidores de comunicação. Por isso começo
+sempre pelo problema do negócio: quem usa, o que decide e como medir se funcionou.
 
-| Área | Ferramentas | Nível |
-|---|---|---|
-| Dados | Python, Pandas | intermediário |
-| Banco de dados | SQL (SQLite, PostgreSQL) | básico, em evolução |
-| BI | Power BI, Excel | básico |
-| Automação e APIs | requests, APIs REST, FastAPI, GitHub Actions, openpyxl, pytest | usados nos projetos abaixo |
-| Engenharia e ML | DuckDB, dbt, scikit-learn, statsmodels, Streamlit | usados nos projetos abaixo |
-| Geodados | geopandas, folium | usados nos projetos abaixo |
-| Desenvolvimento | Java, Node.js, React Native | base acadêmica |
-| Ferramentas | Git, GitHub, Jupyter, VS Code | |
+🇺🇸 Python developer focused on **back-end, data and AI-powered solutions**. I build complete systems,
+from database modeling to API, dashboard and deployment, with automated tests and documentation.
+Technologist degree in Systems Analysis and Development (Estácio, 2026), based in Rio de Janeiro, Brazil.
+Over 10 years of operations background before tech, and I have run my own hosting business since 2020.
 
-### 📌 Projetos
+---
 
-**Análise de dados e SQL**
+## ⭐ Projetos em destaque · Featured projects
 
-- **[Painel de Segurança Pública do RJ](https://github.com/FelipeBarboza1990/painel-seguranca-rj)**: ETL com as estatísticas criminais mensais do ISP-RJ (2014–2026), modelo estrela em SQL e 10 análises, com recorte para Nova Iguaçu e a Baixada Fluminense. `Python` `Pandas` `SQL` `pytest`
-- **[Análise de E-commerce com SQL](https://github.com/FelipeBarboza1990/analise-ecommerce-sql)**: 14 perguntas de negócio sobre 96 mil pedidos da Olist, de receita e RFM a atraso de entrega × nota do cliente. `SQL` `DuckDB` `window functions`
-- **[Preços de Combustíveis no RJ](https://github.com/FelipeBarboza1990/precos-combustiveis-rj)**: 122 mil coletas da ANP (2024–2026), Baixada × capital, dispersão entre postos e a regra dos 70% do etanol. `Python` `SQL` `SQLite`
-- **[Acidentes nas Rodovias Federais do RJ](https://github.com/FelipeBarboza1990/acidentes-rodovias-rj)**: dados da PRF (2021–2026), trechos mais letais, mapa de calor hora × dia e letalidade à noite. `Python` `SQL` `matplotlib`
-- **[Cota Parlamentar dos Deputados do RJ](https://github.com/FelipeBarboza1990/cota-parlamentar-rj)**: gastos da CEAP (2024–2026) por categoria, fornecedor e mês, com regras simples que listam pontos para verificar. `Python` `SQL` `Pandas`
-- **[Mapa do Ideb no RJ](https://github.com/FelipeBarboza1990/mapa-ideb-rj)**: Ideb do INEP (2005–2025) nos 92 municípios do RJ, Baixada × capital × interior, com [mapa interativo](https://felipebarboza1990.github.io/mapa-ideb-rj/) no GitHub Pages. `Python` `geopandas` `folium`
+### [AI Customer Service](https://github.com/FelipeBarboza1990/ai-customer-service)
+Atendimento ao cliente com **classificação automática de chamados** (scikit-learn, 77,8% no holdout),
+**assistente de IA** (Gemini, com mascaramento de dados pessoais e modo offline), **SLA**, histórico
+completo e **dashboard** de indicadores. 50 testes em SQLite e PostgreSQL, CI, Docker.
+**[Demo online](https://ai-customer-service-o7vn.onrender.com)** (usuário `camila`, senha `demo1234`).
+*Customer support desk with ML ticket triage, a GenAI assistant for agents, SLA tracking and KPI dashboard.*
+`FastAPI` `PostgreSQL` `SQLAlchemy` `scikit-learn` `Gemini API` `JWT` `Docker` `GitHub Actions`
+
+### [NeuroThay](https://github.com/FelipeBarboza1990/neurothay)
+Plataforma SaaS para clínicas multidisciplinares acompanharem crianças neurodivergentes: plano
+terapêutico versionado, registro de sessões, evolução, agenda com checagem de conflito, portal dos pais,
+login em duas etapas e isolamento entre clínicas com **Row-Level Security** no PostgreSQL.
+[Protótipo navegável](https://felipebarboza1990.github.io/neurothay/).
+*Multi-tenant SaaS for therapy clinics, with versioned care plans, scheduling, progress tracking and RLS.*
+`FastAPI` `PostgreSQL RLS` `Next.js` `TypeScript` `OpenAPI` `LGPD`
+
+### [API de Gestão de Clientes](https://github.com/FelipeBarboza1990/api-gestao-clientes)
+Back-office de uma hospedagem: CRUD, login JWT e endpoint de MRR, churn e inadimplência.
+47 testes, 97% de cobertura.
+*REST API with JWT auth and SaaS business metrics (MRR, churn, delinquency).*
+`FastAPI` `SQLAlchemy` `PostgreSQL` `pytest`
+
+### [Previsão da Carga de Energia](https://github.com/FelipeBarboza1990/previsao-carga-energia)
+Previsão de 30 dias da carga do Sudeste/Centro-Oeste com dados do ONS: SARIMAX com MAPE de 3,9%
+contra 4,9% do baseline em 12 janelas de backtest.
+*30-day electricity load forecast; SARIMAX beats the baseline in walk-forward backtesting.*
+`statsmodels` `scikit-learn` `time series`
+
+---
+
+## 🛠️ Stack
+
+| Área | Ferramentas |
+|---|---|
+| Back-end e APIs | Python, FastAPI, SQLAlchemy, Alembic, Pydantic, APIs REST, JWT |
+| Banco de dados | PostgreSQL, SQLite, DuckDB, SQL (window functions, modelagem estrela) |
+| Dados e BI | Pandas, dbt, Power BI, Excel/openpyxl, Streamlit |
+| Machine learning e IA | scikit-learn, statsmodels, NLP com TF-IDF, Google Gemini API |
+| Front-end | JavaScript, HTML/CSS, React, Next.js, TypeScript |
+| Qualidade e entrega | pytest, Ruff, Git, GitHub Actions (CI), Docker, Render, GitHub Pages |
+
+Nível declarado: Python e Pandas intermediário; SQL e Power BI em evolução. As demais ferramentas
+foram usadas nos projetos listados aqui, cada um com código, testes e documentação públicos.
+
+---
+
+## 📂 Outros projetos · More projects
+
+**Dados e SQL**
+[Painel de Segurança Pública do RJ](https://github.com/FelipeBarboza1990/painel-seguranca-rj) ·
+[Análise de E-commerce com SQL](https://github.com/FelipeBarboza1990/analise-ecommerce-sql) ·
+[Preços de Combustíveis no RJ](https://github.com/FelipeBarboza1990/precos-combustiveis-rj) ·
+[Acidentes nas Rodovias Federais do RJ](https://github.com/FelipeBarboza1990/acidentes-rodovias-rj) ·
+[Cota Parlamentar dos Deputados do RJ](https://github.com/FelipeBarboza1990/cota-parlamentar-rj) ·
+[Mapa do Ideb no RJ](https://github.com/FelipeBarboza1990/mapa-ideb-rj)
 
 **Engenharia de dados e automação**
+[Monitor de Indicadores Econômicos (API do BCB)](https://github.com/FelipeBarboza1990/monitor-indicadores-bcb) ·
+[Monitor de Vagas de Dados](https://github.com/FelipeBarboza1990/monitor-vagas-dados) ·
+[Inflação (IPCA) com dbt](https://github.com/FelipeBarboza1990/inflacao-ipca-dbt) ·
+[Monitor de Dengue da Baixada](https://github.com/FelipeBarboza1990/monitor-dengue-baixada) ·
+[Relatório de Produção de Obra](https://github.com/FelipeBarboza1990/relatorio-producao-obra) ·
+[Relatório de Desemprego em Excel](https://github.com/FelipeBarboza1990/relatorio-desemprego-excel)
 
-- **[Monitor de Indicadores Econômicos](https://github.com/FelipeBarboza1990/monitor-indicadores-bcb)**: coleta diária de dólar, Selic e IPCA na API do Banco Central, histórico em SQLite, relatório com alerta e automação no GitHub Actions. `Python` `API REST` `SQLite` `GitHub Actions`
-- **[Monitor de Vagas de Dados](https://github.com/FelipeBarboza1990/monitor-vagas-dados)**: coleta diária das vagas públicas da Gupy e das habilidades pedidas em cada nível. `Python` `SQLite` `regex` `GitHub Actions`
-- **[Inflação (IPCA) com dbt](https://github.com/FelipeBarboza1990/inflacao-ipca-dbt)**: API SIDRA do IBGE → DuckDB → modelos dbt (staging, intermediate, marts) com 22 testes; RM Rio × Brasil. `dbt` `DuckDB` `Python`
-- **[Monitor de Dengue da Baixada](https://github.com/FelipeBarboza1990/monitor-dengue-baixada)**: API do InfoDengue (2020–2026) com carga incremental, incidência por 100 mil e painel Streamlit. `Python` `SQL` `Streamlit`
-- **[Relatório de Produção de Obra](https://github.com/FelipeBarboza1990/relatorio-producao-obra)**: automatiza o apontamento de produção que eu fazia à mão em obra: validação, KPIs e relatório em Excel (base sintética). `Python` `pandas` `openpyxl`
-- **[Relatório de Desemprego em Excel](https://github.com/FelipeBarboza1990/relatorio-desemprego-excel)**: PNAD Contínua (2012–2026) pela API do SIDRA, gerando um Excel com KPIs, ranking das UFs e gráfico nativo, atualizado todo mês pelo GitHub Actions. `Python` `openpyxl` `GitHub Actions`
+**Machine learning**
+[Classificador de Chamados de Suporte](https://github.com/FelipeBarboza1990/classificador-chamados-suporte)
 
-**Machine learning e back-end**
+**Front-end**
+[Site para servidor de Lineage 2 (projeto pessoal)](https://github.com/FelipeBarboza1990/l2smorly-site)
 
-- **[Classificador de Chamados de Suporte](https://github.com/FelipeBarboza1990/classificador-chamados-suporte)**: triagem de chamados de uma hospedagem de servidores em 6 categorias, comparando 3 modelos (base sintética). `scikit-learn` `NLP` `Streamlit`
-- **[API de Gestão de Clientes](https://github.com/FelipeBarboza1990/api-gestao-clientes)**: back-office de hospedagem com CRUD, login JWT e endpoint de MRR, churn e inadimplência; 47 testes, 97% de cobertura. `FastAPI` `SQLAlchemy` `PostgreSQL`
-- **[Previsão da Carga de Energia](https://github.com/FelipeBarboza1990/previsao-carga-energia)**: previsão de 30 dias da carga do Sudeste/Centro-Oeste com dados do ONS (2018–2026); SARIMAX com MAPE de 3,9% contra 4,9% do baseline em 12 janelas de backtest. `statsmodels` `scikit-learn` `séries temporais`
+Todos os projetos em Python têm testes automatizados rodando no GitHub Actions.
 
-### 📫 Contato
+---
+
+## 📊 GitHub
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=FelipeBarboza1990&show_icons=true&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub de Felipe Barboza">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeBarboza1990&layout=compact&hide_border=true&langs_count=8" alt="Linguagens mais usadas">
+</p>
+
+## 📫 Contato · Contact
 
 [LinkedIn](https://www.linkedin.com/in/felipe-barboza) · [felipebarboza01@gmail.com](mailto:felipebarboza01@gmail.com)
+
+Aberto a vagas de **Desenvolvedor Python Júnior, Desenvolvedor de Software Júnior, Desenvolvedor de APIs,
+Analista de Sistemas Júnior, Analista de Dados Júnior e Analista de BI Júnior**, híbrido no Rio de Janeiro
+ou remoto. · *Open to junior software, Python, API, data and BI roles (hybrid in Rio de Janeiro or remote).*
