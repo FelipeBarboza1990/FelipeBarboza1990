@@ -31,6 +31,17 @@ completo e **dashboard** de indicadores. 50 testes em SQLite e PostgreSQL, CI, D
 
 `FastAPI` `PostgreSQL` `SQLAlchemy` `scikit-learn` `Gemini API` `JWT` `Docker` `GitHub Actions`
 
+### [BI Intelligence](https://github.com/FelipeBarboza1990/bi-intelligence)
+BI comercial de uma distribuidora fictícia do RJ: pipeline em Python, modelo estrela em PostgreSQL
+(11 views com CTEs e window functions) e relatório **Power BI** de 5 páginas com **51 medidas DAX** (YoY, YTD,
+margem, churn, meta, curva ABC), conferidas contra SQL (25 de 25 batendo). Projeto Power BI versionado em
+texto (PBIP: TMDL e PBIR), gerado por Python e validado no CI; 180 testes de qualidade de dados.
+**[Ver o painel](https://felipebarboza1990.github.io/bi-intelligence/)** (capturas, PDF e o .pbix no repositório).
+
+*Commercial BI: Python pipeline, PostgreSQL star schema and a Power BI report as code, with DAX cross-checked against SQL.*
+
+`Power BI` `DAX` `SQL` `PostgreSQL` `Python` `pandas` `PBIP`
+
 ### [NeuroThay](https://github.com/FelipeBarboza1990/neurothay)
 Plataforma SaaS para clínicas multidisciplinares acompanharem crianças neurodivergentes: plano
 terapêutico versionado, registro de sessões, evolução, agenda com checagem de conflito, portal dos pais,
