@@ -2,7 +2,7 @@
 
 ### Software Developer · Data Analytics · AI Solutions
 
-🇧🇷 Desenvolvedor Python com foco em **back-end, dados e soluções com IA**. Construo sistemas completos,
+**PT** · Desenvolvedor Python com foco em **back-end, dados e soluções com IA**. Construo sistemas completos,
 da modelagem do banco à API, ao painel e ao deploy, sempre com testes e documentação.
 Formado em Análise e Desenvolvimento de Sistemas (Estácio, 2026) · Nova Iguaçu, RJ.
 
@@ -10,7 +10,7 @@ Antes da tecnologia, passei mais de 10 anos no controle operacional de obras e p
 administro a TS3 Smart, minha empresa de hospedagem de servidores de comunicação. Por isso começo
 sempre pelo problema do negócio: quem usa, o que decide e como medir se funcionou.
 
-🇺🇸 Python developer focused on **back-end, data and AI-powered solutions**. I build complete systems,
+**EN** · Python developer focused on **back-end, data and AI-powered solutions**. I build complete systems,
 from database modeling to API, dashboard and deployment, with automated tests and documentation.
 Technologist degree in Systems Analysis and Development (Estácio, 2026), based in Rio de Janeiro, Brazil.
 Over 10 years of operations background before tech, and I have run my own hosting business since 2020.
@@ -24,7 +24,9 @@ Atendimento ao cliente com **classificação automática de chamados** (scikit-l
 **assistente de IA** (Gemini, com mascaramento de dados pessoais e modo offline), **SLA**, histórico
 completo e **dashboard** de indicadores. 50 testes em SQLite e PostgreSQL, CI, Docker.
 **[Demo online](https://ai-customer-service-o7vn.onrender.com)** (usuário `camila`, senha `demo1234`).
+
 *Customer support desk with ML ticket triage, a GenAI assistant for agents, SLA tracking and KPI dashboard.*
+
 `FastAPI` `PostgreSQL` `SQLAlchemy` `scikit-learn` `Gemini API` `JWT` `Docker` `GitHub Actions`
 
 ### [NeuroThay](https://github.com/FelipeBarboza1990/neurothay)
@@ -32,19 +34,25 @@ Plataforma SaaS para clínicas multidisciplinares acompanharem crianças neurodi
 terapêutico versionado, registro de sessões, evolução, agenda com checagem de conflito, portal dos pais,
 login em duas etapas e isolamento entre clínicas com **Row-Level Security** no PostgreSQL.
 [Protótipo navegável](https://felipebarboza1990.github.io/neurothay/).
+
 *Multi-tenant SaaS for therapy clinics, with versioned care plans, scheduling, progress tracking and RLS.*
+
 `FastAPI` `PostgreSQL RLS` `Next.js` `TypeScript` `OpenAPI` `LGPD`
 
 ### [API de Gestão de Clientes](https://github.com/FelipeBarboza1990/api-gestao-clientes)
 Back-office de uma hospedagem: CRUD, login JWT e endpoint de MRR, churn e inadimplência.
 47 testes, 97% de cobertura.
+
 *REST API with JWT auth and SaaS business metrics (MRR, churn, delinquency).*
+
 `FastAPI` `SQLAlchemy` `PostgreSQL` `pytest`
 
 ### [Previsão da Carga de Energia](https://github.com/FelipeBarboza1990/previsao-carga-energia)
 Previsão de 30 dias da carga do Sudeste/Centro-Oeste com dados do ONS: SARIMAX com MAPE de 3,9%
 contra 4,9% do baseline em 12 janelas de backtest.
+
 *30-day electricity load forecast; SARIMAX beats the baseline in walk-forward backtesting.*
+
 `statsmodels` `scikit-learn` `time series`
 
 ---
